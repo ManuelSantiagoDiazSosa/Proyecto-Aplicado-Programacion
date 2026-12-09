@@ -1,3 +1,5 @@
+[![Abrir en Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ManuelSantiagoDiazSosa/Proyecto-Aplicado-Programacion/blob/main/Proyecto_Aplicado.ipynb)
+
 Sistema Automatizado de Gestión de Inventario y Seguridad Quimica para Laboratorios
 
 1. **Descripción del proyecto**
